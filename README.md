@@ -14,9 +14,6 @@ This project compares three classification approaches:
 
 ## Project Structure
 
-```
-
-```
 
 ## Dataset
 
