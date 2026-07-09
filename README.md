@@ -1,6 +1,6 @@
 # DGA Domain Detection using Deep Learning
 
-**Bachelor's Thesis** — Tehničko veleučilište u Zagrebu (TVZ), 2026
+**Bachelor's Thesis** for Tehničko veleučilište u Zagrebu (TVZ), 2026
 
 ## Overview
 
