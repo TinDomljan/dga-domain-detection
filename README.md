@@ -11,24 +11,11 @@ This project compares three classification approaches:
 2. **Character-level LSTM** — recurrent neural network that reads domains character by character
 3. **1D-CNN** — convolutional neural network that detects local character patterns in domains
 
-Models are evaluated using precision, recall, F1-score, and ROC-AUC on a dataset of legitimate domains and DGA samples from multiple malware families. An additional generalization experiment tests model performance on DGA families not seen during training.
 
 ## Project Structure
 
 ```
-├── notebooks/
-│   ├── 01_eda.ipynb                # Exploratory data analysis
-│   ├── 02_baseline_random_forest.ipynb  # N-gram + RF baseline
-│   ├── 03_lstm_model.ipynb         # Character-level LSTM
-│   ├── 04_cnn_model.ipynb          # 1D-CNN model
-│   └── 05_comparison.ipynb         # Final model comparison
-├── src/
-│   ├── preprocessing.py            # Data loading & preprocessing utilities
-│   └── evaluation.py               # Evaluation metrics & plotting functions
-├── figures/                        # Generated plots for thesis
-├── results/                        # Model results, metrics, saved models
-├── thesis/                         # Thesis document drafts
-└── README.md
+
 ```
 
 ## Dataset
@@ -38,11 +25,7 @@ Models are evaluated using precision, recall, F1-score, and ROC-AUC on a dataset
 
 ## Tech Stack
 
-- Python 3.10+
-- PyTorch / Keras
-- scikit-learn
-- pandas, numpy, matplotlib, seaborn
-- Kaggle Notebooks (GPU)
+
 
 ## Key References
 
@@ -51,4 +34,4 @@ Models are evaluated using precision, recall, F1-score, and ROC-AUC on a dataset
 
 ## Author
 
-[Tvoje ime] — TVZ Zagreb, 2026
+Tin Juraj Domljan — TVZ Zagreb, 2026
