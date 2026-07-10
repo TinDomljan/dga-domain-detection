@@ -1,3 +1,4 @@
+![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
 # DGA Domain Detection using Deep Learning
 
 **Bachelor's Thesis** for Tehničko veleučilište u Zagrebu (TVZ), 2026
