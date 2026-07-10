@@ -12,10 +12,6 @@ This project compares three classification approaches:
 3. **1D-CNN** — convolutional neural network that detects local character patterns in domains
 
 
-## Currently Done
-Domain length, entropy and vowel ratio analysis, scatter point graph presenting differences between legit domains and DGA in comparison of domain length and entropy.
-
-
 
 ## Dataset
 
