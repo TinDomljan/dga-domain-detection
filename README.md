@@ -1,3 +1,4 @@
+![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
 # DGA Domain Detection using Deep Learning
 
 **Bachelor's Thesis** for Tehničko veleučilište u Zagrebu (TVZ), 2026
@@ -10,10 +11,6 @@ This project compares three classification approaches:
 1. **N-gram + Random Forest** — classical ML baseline using character n-gram features
 2. **Character-level LSTM** — recurrent neural network that reads domains character by character
 3. **1D-CNN** — convolutional neural network that detects local character patterns in domains
-
-
-## Currently Done
-Domain length, entropy and vowel ratio analysis, scatter point graph presenting differences between legit domains and DGA in comparison of domain length and entropy.
 
 
 
